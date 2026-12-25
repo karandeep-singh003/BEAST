@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BEAST — Whey Protein, Creatine &amp; Pre-Workout</title>
+  <meta name="description" content="Explore the BEAST range. Compare flavours and pack sizes, check nutrition and put together your order.">
+  <meta name="theme-color" content="#f7d4b4">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preload" href="./static/art/cocoa.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="./src/shop.css">
+</head>
+<body>
+  <a class="skip" href="#whey">Skip to the shop</a>
+  <header>
+    <a class="logo" href="#whey" aria-label="BEAST home"></a>
+    <nav aria-label="Shop">
+      <a href="#whey" aria-current="location">Whey</a>
+      <a href="#creatine">Creatine</a>
+      <a href="#pre">Pre-Workout</a>
+      <a href="#faq">Gym FAQ</a>
+    </nav>
+    <button class="bag" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 8h16.4l1.1 13H2.7L3.8 8ZM8 10V6a4 4 0 0 1 8 0v4"/></svg><span>Bag (<span id="count">0</span>)</span></button>
+  </header>
+  <main>
+    <h1 class="sr">BEAST supplements</h1>
+    <section class="product" id="whey"></section>
+    <section id="strength" aria-labelledby="gym-head">
+      <div class="equipment" aria-hidden="true"><div class="bar-still"><i></i><i></i></div></div>
+      <div class="training">
+        <p class="kicker">02 &nbsp; / &nbsp; Creatine</p>
+        <h2 id="gym-head">One more<br> rep.</h2>
+        <button class="load primary" aria-describedby="coach"><span>Hold to lift</span><span aria-hidden="true">↑</span></button>
+        <p class="hint" id="coach" aria-live="polite">Hold for 1.5 seconds or press Enter</p>
+      </div>
+      <a class="under pass" href="#creatine">Skip to creatine ↓</a>
+    </section>
+    <section class="product" id="creatine"></section>
+    <section class="product" id="pre"></section>
+    <section id="faq" aria-labelledby="questions">
+      <div><p class="kicker">04 &nbsp; / &nbsp; Gym FAQ</p><h2 id="questions">Gym<br> talk.</h2></div>
+      <div class="answers">
+        <details><summary>Which whey flavour tastes most like dessert?</summary><p>Midnight Cocoa has a dark chocolate profile. Strawberry Cream is lighter and fruitier, while Saffron Pistachio has a nutty finish.</p></details>
+        <details><summary>Which creatine has no added flavour?</summary><p>Pure is the unflavoured option. Choose Lemon Soda if you prefer a citrus flavour. Check the current pack for the full ingredient list.</p></details>
+        <details><summary>How many sessions will a tub cover?</summary><p>Check the serving count beside each price. For example, a 30-serving tub covers 30 sessions if you use one serving per session. Use the serving size on your actual pack.</p></details>
+        <details><summary>How much caffeine is in the pre-workout?</summary><p>The preview shows a sample formula. Ask for a photo of the latest label for your flavour before ordering so you can check the actual caffeine per serving.</p></details>
+        <details><summary>Can I check the batch and allergens first?</summary><p>Yes. Include the flavour in your WhatsApp request and ask for the batch code, expiry date, ingredients and allergen panel on the current tub.</p></details>
+        <details><summary>Can I order different flavours together?</summary><p>Yes. Add each flavour to your bag and adjust the quantities there. WhatsApp opens with your selection ready to review. Confirm stock, shipping and the final price with BEAST before payment.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div><a href="https://wa.me/916239635995" target="_blank" rel="noopener noreferrer" class="under">Message BEAST ↗</a><a href="tel:+916239635995">+91 62396 35995</a><a href="#whey" class="under">Back to top ↑</a></div>
+    <a class="logo" href="#whey" aria-label="BEAST home"></a>
+  </footer>
+  <dialog id="sheet" aria-labelledby="panel-title">
+    <button class="close" aria-label="Close" autofocus>×</button><div id="content"></div>
+  </dialog>
+  <div class="sr" role="status" id="status"></div>
+  <noscript>Enable JavaScript to explore flavours and build your bag. Contact BEAST at +91 62396 35995.</noscript>
+  <script type="module" src="./src/shop.js"></script>
+</body>
+</html>

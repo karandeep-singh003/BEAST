@@ -1,0 +1,18 @@
+{
+  "name": "beast-storefront",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --port 5191",
+    "build": "vite build && mkdir -p dist/static/models && cp static/models/Bar_*.bin static/models/Plate_*.bin dist/static/models/ && cp -R static/art static/licenses static/wordmark.svg dist/static/",
+    "preview": "vite preview --port 4191",
+    "test": "npm run build && node tools/check.mjs"
+  },
+  "version": "1.0.0",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.6"
+  }
+}

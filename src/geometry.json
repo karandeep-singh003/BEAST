@@ -1,0 +1,56 @@
+{
+  "Bar_Collar_R": {
+    "asset": "Barbell",
+    "vertices": 1323,
+    "indices": 7500,
+    "rgb": false
+  },
+  "Bar_EndCap_R": {
+    "asset": "Barbell",
+    "vertices": 680,
+    "indices": 3597,
+    "rgb": false
+  },
+  "Bar_Sleeve_R": {
+    "asset": "Barbell",
+    "vertices": 1207,
+    "indices": 6600,
+    "rgb": false
+  },
+  "Bar_Shaft": {
+    "asset": "Barbell",
+    "vertices": 1376,
+    "indices": 7497,
+    "rgb": false
+  },
+  "Bar_Knurl_R": {
+    "asset": "Barbell",
+    "vertices": 864,
+    "indices": 5100,
+    "rgb": false
+  },
+  "Plate_Hub": {
+    "asset": "Bumper_Plate",
+    "vertices": 1545,
+    "indices": 8097,
+    "rgb": false
+  },
+  "Plate_BEAST_Relief": {
+    "asset": "Bumper_Plate",
+    "vertices": 4211,
+    "indices": 21900,
+    "rgb": false
+  },
+  "Plate_Index_Stripe": {
+    "asset": "Bumper_Plate",
+    "vertices": 1000,
+    "indices": 4497,
+    "rgb": false
+  },
+  "Plate_Rubber": {
+    "asset": "Bumper_Plate",
+    "vertices": 8802,
+    "indices": 51897,
+    "rgb": false
+  }
+}
